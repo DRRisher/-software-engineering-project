@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.example.safebankmobile.app-pngs-11:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable-mdpi_ic_launcher_background.png.flat",
+        "source": "com.example.safebankmobile.app-pngs-11:/drawable-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable-xhdpi_ic_launcher_background.png.flat",
+        "source": "com.example.safebankmobile.app-pngs-11:/drawable-xhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/layout_activity_main.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/layout_activity_login.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable-anydpi-v21_ic_launcher_background.xml.flat",
+        "source": "com.example.safebankmobile.app-pngs-11:/drawable-anydpi-v21/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/layout_item_account.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/layout/item_account.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/layout_item_transaction.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable-hdpi_ic_launcher_background.png.flat",
+        "source": "com.example.safebankmobile.app-pngs-11:/drawable-hdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/layout_activity_registration.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/layout/activity_registration.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable_nav_item_background.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/drawable/nav_item_background.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable_fab_background.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/drawable/fab_background.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable_card_background.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/drawable/card_background.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable_nav_drawer_background.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/drawable/nav_drawer_background.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable-xxhdpi_ic_launcher_background.png.flat",
+        "source": "com.example.safebankmobile.app-pngs-11:/drawable-xxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable_edittext_background.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/drawable/edittext_background.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "com.example.safebankmobile.app-pngs-11:/drawable-xxxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable_button_background.xml.flat",
+        "source": "com.example.safebankmobile.app-main-17:/drawable/button_background.xml"
+    },
+    {
+        "merged": "com.example.safebankmobile.app-merged_res-15:/drawable-ldpi_ic_launcher_background.png.flat",
+        "source": "com.example.safebankmobile.app-pngs-11:/drawable-ldpi/ic_launcher_background.png"
+    }
+]
