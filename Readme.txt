@@ -1,1 +1,0 @@
-Adapted to Pixel 2, android 8.1 "Oreo", JDK 17.
