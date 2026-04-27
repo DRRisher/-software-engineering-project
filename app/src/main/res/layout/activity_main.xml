@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F0F4F8">
+
+        <!-- Top header bar -->
+        <LinearLayout
+            android:id="@+id/headerBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1565C0"
+            android:padding="20dp"
+            android:paddingTop="36dp"
+            android:paddingBottom="28dp">
+
+            <TextView
+                android:id="@+id/welcomeTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome back"
+                android:textColor="#B3E5FC"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/userEmailTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="user@example.com"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- Scrollable body -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="120dp"
+            android:fillViewport="true"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- ===== ACCOUNTS SECTION ===== -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="My Accounts"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A237E"
+                    android:layout_marginBottom="8dp" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/accountsRecyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:layout_marginBottom="16dp" />
+
+                <TextView
+                    android:id="@+id/noAccountsText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="No accounts yet. Use the ☰ menu to add one!"
+                    android:textColor="#9E9E9E"
+                    android:textSize="14sp"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- ===== TRANSACTIONS SECTION ===== -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Transactions"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A237E"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/selectAccountHintText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tap an account card above to view its transactions."
+                    android:textColor="#9E9E9E"
+                    android:textSize="13sp"
+                    android:gravity="center"
+                    android:visibility="visible"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Transactions box with fixed height + scrollbar -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/card_background"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <ScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="300dp"
+                        android:scrollbars="vertical"
+                        android:fadeScrollbars="false">
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/transactionsRecyclerView"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:nestedScrollingEnabled="false" />
+
+                    </ScrollView>
+
+                    <TextView
+                        android:id="@+id/noTransactionsText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="No transactions for this account."
+                        android:textColor="#9E9E9E"
+                        android:textSize="13sp"
+                        android:gravity="center"
+                        android:visibility="gone"
+                        android:padding="16dp" />
+
+                </LinearLayout>
+
+                <!-- bottom padding -->
+                <View android:layout_width="match_parent" android:layout_height="80dp" />
+
+            </LinearLayout>
+
+        </ScrollView>
+
+        <!-- FAB to open drawer -->
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/menuFab"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="24dp"
+            android:contentDescription="Open Menu"
+            android:src="@android:drawable/ic_menu_more"
+            app:backgroundTint="#1565C0"
+            app:tint="@android:color/white"
+            app:elevation="8dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto"/>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <!-- ===== SIDE DRAWER ===== -->
+    <LinearLayout
+        android:id="@+id/sideDrawer"
+        android:layout_width="260dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="end"
+        android:background="@drawable/nav_drawer_background"
+        android:orientation="vertical"
+        android:padding="0dp">
+
+        <!-- Drawer Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#0D47A1"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:paddingTop="48dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚙️  Menu"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Manage your accounts"
+                android:textColor="#90CAF9"
+                android:textSize="13sp"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#283593" />
+
+        <!-- Nav Items -->
+        <TextView
+            android:id="@+id/navAddAccount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="➕  Add Account"
+            android:textColor="#E3F2FD"
+            android:textSize="16sp"
+            android:padding="20dp"
+            android:background="@drawable/nav_item_background" />
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#1A3A8F" />
+
+        <TextView
+            android:id="@+id/navRemoveAccount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="➖  Remove Account"
+            android:textColor="#E3F2FD"
+            android:textSize="16sp"
+            android:padding="20dp"
+            android:background="@drawable/nav_item_background" />
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#1A3A8F" />
+
+        <TextView
+            android:id="@+id/navTransfer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔄  Transfer Funds"
+            android:textColor="#E3F2FD"
+            android:textSize="16sp"
+            android:padding="20dp"
+            android:background="@drawable/nav_item_background" />
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#1A3A8F" />
+
+        <TextView
+            android:id="@+id/navAdminTools"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔧  ADMIN TOOLS"
+            android:textColor="#FFD54F"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="20dp"
+            android:background="@drawable/nav_item_background" />
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#1A3A8F" />
+
+        <!-- Spacer -->
+        <View android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Logout at bottom -->
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#283593" />
+
+        <TextView
+            android:id="@+id/navLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚪  Log Out"
+            android:textColor="#EF9A9A"
+            android:textSize="16sp"
+            android:padding="20dp"
+            android:background="@drawable/nav_item_background" />
+
+    </LinearLayout>
+
+</androidx.drawerlayout.widget.DrawerLayout>
